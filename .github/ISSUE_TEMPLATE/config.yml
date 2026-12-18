@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/Tuvima/.github/blob/main/SECURITY.md
+    about: Choose a private reporting channel before sharing details.
+  - name: Find help
+    url: https://github.com/Tuvima/.github/blob/main/SUPPORT.md
+    about: Check project guides and support options.
